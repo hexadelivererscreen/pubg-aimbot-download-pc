@@ -23,4 +23,4 @@ Every player handles recoil differently depending on their mouse DPI and in-game
 ## Trying the Build and Upgrading
 
 We want you to test our tool in real matches before making any financial commitment, which is why every new download includes a fully functional 7-day trial key. This trial period lets you evaluate the aiming feel and overall performance during your normal gaming sessions. Once your 7 days are up and you decide you want to keep using the toolkit for your daily sessions, you can easily transition to our paid access tiers for uninterrupted use.
-                           
+                            
